@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <!-- The independent .NET Evidence Packet verifier as an installable library
-      . These are the exact sources the three-runtime conformance
+  <!-- The independent .NET Evidence Packet verifier as an installable library.
+       These are the exact sources the three-runtime conformance
        suite exercises — the harness in conformance/dotnet references this
        project, so the packaged code and the conformance-gated code cannot
        drift. Implemented from the published specifications in docs/ alone: no
